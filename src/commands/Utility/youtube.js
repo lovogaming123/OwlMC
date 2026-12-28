@@ -49,7 +49,7 @@ async function checkOne(client, guildId, sub) {
 
     const channel = await client.channels.fetch(current.postIn);
     await channel.send({
-        content: `@everyone 🔴 **@${current.handle}** live hai!\nhttps://youtu.be/${id}`,
+        content: `@everyone 🔴 **@${current.handle}** now live!\nhttps://youtu.be/${id}`,
         allowedMentions: { parse: ['everyone'] },
     });
 
