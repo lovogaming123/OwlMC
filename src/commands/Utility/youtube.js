@@ -3,7 +3,7 @@ import { getFromDb, setInDb } from '../../utils/database.js';
 
 const KEY = 'youtube:subscriptions';
 const SUPPORT = '# 💖 Go show your support! 💖\n## 👍 Like  •  💬 Comment  •  🔔 Subscribe';
-const LIVE_ROLE = 'YouTubez'; // live notification mein ye role bhi ping hoga
+const LIVE_ROLE = 'YouTube'; // live notification mein ye role bhi ping hoga
 
 async function load() {
     const data = (await getFromDb(KEY, {})) || {};
